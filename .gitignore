@@ -7,3 +7,5 @@ composer.phar
 package.tar
 /packages.json
 /.phpunit
+config.bat
+node_modules
